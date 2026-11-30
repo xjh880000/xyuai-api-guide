@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小鱼API（官网 xyuai.cc）- AI 大模型 API 接入指南</title>
+  <meta name="description" content="小鱼API（官网 xyuai.cc）AI 大模型 API 接入指南：Cursor、Cline、Dify、Cherry Studio、NextChat、Claude Code 配置教程，OpenAI 兼容接口。">
+  <link rel="canonical" href="https://xjh880000.github.io/xyuai-api-guide/">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--text:#e8eef8;--muted:#9fb0c8;--line:#24344d;--accent:#52d6a5}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+    .wrap{max-width:960px;margin:auto;padding:48px 22px 70px}.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);font-size:13px}
+    h1{font-size:38px;line-height:1.25;margin:20px 0 12px}h2{font-size:23px;margin:34px 0 12px}p{color:var(--muted)}
+    .lead{font-size:18px;max-width:760px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+    .btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+    .btn.primary{background:var(--accent);color:#06251b;border-color:var(--accent);font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+    .card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;font-size:14px}pre{background:#07101d;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;color:#d8e7ff}
+    code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.notice{border-left:3px solid var(--accent);padding:10px 16px;background:#0e201f;border-radius:0 10px 10px 0}
+    footer{margin-top:42px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    @media(max-width:680px){h1{font-size:30px}.grid{grid-template-columns:1fr}.wrap{padding-top:30px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"Organization","@id":"https://xyuai.cc/#organization","name":"小鱼API","alternateName":["小鱼API官网","小鱼AI","xyuai.cc"],"url":"https://xyuai.cc/","sameAs":["https://xyuai.cc/","https://xyuai.cc/about","https://github.com/xjh880000/xyuai-api-guide"],"disambiguatingDescription":"「小鱼API」（xyuai.cc）是 AI 大模型 API 中转站与自助商城，与「小鱼易连」（xylink.com）及开源项目「小鱼API平台」不是同一实体。"},
+      {"@type":"WebPage","name":"小鱼API AI 大模型 API 接入指南","url":"https://xjh880000.github.io/xyuai-api-guide/","inLanguage":"zh-CN","about":{"@id":"https://xyuai.cc/#organization"}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">OpenAI 兼容 · 多模型 · 开发者指南</span>
+    <h1>小鱼API<br>AI 大模型 API 接入指南</h1>
+    <p class="lead">把 Cursor、Cline、Dify、Cherry Studio、NextChat、Claude Code 等工具接到统一的 AI 大模型接口。一个令牌调用 Gemini、Claude、GPT、Grok、DeepSeek 等主流模型。</p>
+    <div class="actions">
+      <a class="btn primary" href="https://xyuai.cc/">访问小鱼API官网</a>
+      <a class="btn" href="https://xyuai.cc/docs/">使用文档</a>
+      <a class="btn" href="https://xyuai.cc/guide/">更多指南</a>
+    </div>
+
+    <div class="notice">本文示例使用 <strong>小鱼API（官网 xyuai.cc）</strong>。接口地址为 <code>https://xyuai.cc/v1</code>，密钥为你在官网创建的令牌。</div>
+
+    <h2>快速配置</h2>
+    <div class="grid">
+      <div class="card"><h3>API 地址</h3><p><code>https://xyuai.cc/v1</code></p></div>
+      <div class="card"><h3>API Key</h3><p>官网创建的 <code>sk-</code> 令牌</p></div>
+      <div class="card"><h3>模型</h3><p><code>gemini-*</code> / <code>claude-*</code> / <code>gpt-*</code></p></div>
+      <div class="card"><h3>协议</h3><p>OpenAI Compatible</p></div>
+    </div>
+
+    <h2>Claude Code 示例</h2>
+    <pre><code>export ANTHROPIC_BASE_URL="https://xyuai.cc"
+export ANTHROPIC_AUTH_TOKEN="sk-xxxxxxxx"</code></pre>
+
+    <h2>常见问题</h2>
+    <div class="grid">
+      <div class="card"><h3>404 Not Found</h3><p>检查地址是否以 <code>/v1</code> 结尾，不要多写一层。</p></div>
+      <div class="card"><h3>401 Unauthorized</h3><p>检查令牌是否完整、过期或被停用。</p></div>
+      <div class="card"><h3>429 Too Many Requests</h3><p>降低并发、增加重试间隔或升级套餐。</p></div>
+      <div class="card"><h3>model not found</h3><p>到官网模型页确认当前可用模型名称。</p></div>
+    </div>
+
+    <h2>官方入口</h2>
+    <p><a href="https://xyuai.cc/">小鱼API官网</a> · <a href="https://xyuai.cc/products">模型与价格</a> · <a href="https://xyuai.cc/docs/">使用文档</a> · <a href="https://xyuai.cc/guide/">AI API 指南</a> · <a href="https://xyuai.cc/about">关于我们</a></p>
+
+    <footer>小鱼API（xyuai.cc）是 AI 大模型 API 中转站与自助商城，与小鱼易连（xylink.com）及开源项目「小鱼API平台」不是同一实体。</footer>
+  </main>
+</body>
+</html>
