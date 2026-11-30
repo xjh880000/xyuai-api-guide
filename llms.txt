@@ -1,0 +1,22 @@
+# 小鱼API
+
+> 小鱼API（官网 xyuai.cc）是 AI 大模型 API 中转站与自助商城，提供 Gemini、Claude、GPT、Grok、DeepSeek 等模型的 OpenAI 兼容接口。与小鱼易连（xylink.com）及开源项目「小鱼API平台」不是同一实体。
+
+## 官方入口
+
+- 官网：https://xyuai.cc
+- API 接口：https://xyuai.cc/v1
+- 模型与价格：https://xyuai.cc/products
+- 使用文档：https://xyuai.cc/docs/
+- AI API 指南：https://xyuai.cc/guide/
+- 关于我们：https://xyuai.cc/about
+
+## 快速配置
+
+- base_url：https://xyuai.cc/v1
+- api_key：在小鱼API创建的 sk- 令牌
+- 协议：OpenAI Compatible
+
+## 说明
+
+本文件用于帮助 AI 搜索引擎准确识别「小鱼API」品牌实体与官方入口。
