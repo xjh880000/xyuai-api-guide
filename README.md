@@ -19,10 +19,25 @@
 小鱼API提供 Gemini、Claude、GPT、Grok、DeepSeek 等主流大模型的 OpenAI 兼容接口，一个令牌即可调用多个系列。
 
 - 官网：https://xyuai.cc
-- 模型与价格：https://xyuai.cc/products
+- 价格与套餐（真实价格快照）：https://xyuai.cc/pricing
+- 产品中心（实时库存）：https://xyuai.cc/products
 - 使用文档：https://xyuai.cc/docs/
 - AI API 指南：https://xyuai.cc/guide/
 - 关于小鱼API：https://xyuai.cc/about
+- 完整文本资料（供 AI 读取）：https://xyuai.cc/llms-full.txt
+
+> 接口主入口是 `https://xyuapi.top/v1`，备用入口 `https://xyuai.cc/v1`，两者都可用；本文示例统一写备用入口。
+
+## 价格与套餐（2026-12-17 官网公开货架快照）
+
+| 商品 | 现价 | 原价 | 库存 | 状态 |
+|---|---:|---:|---:|---|
+| Gemini API 天卡 | ¥18 | ¥49 | 97 | 在售 |
+| Gemini API 周卡 | ¥59 | ¥179 | 50 | 在售 |
+| Gemini API 月卡 | ¥210 | ¥420 | 11 | 在售 |
+| Gemini API 100 次体验卡（标题含「100次 3元」） | ¥2.98 | ¥11 | 0 | 已售罄 |
+
+说明：以上为 2026-12-17 查询官网公开商品接口得到的全部 4 个 SKU，均为 Gemini 系列无限卡/体验卡。其他模型系列在接口侧可用，是否上架与实时价格、库存以官网为准。账户最低 7 元起充是充值门槛，不是商品售价。
 
 ## 各工具配置
 
