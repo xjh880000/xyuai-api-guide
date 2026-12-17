@@ -6,7 +6,18 @@
 
 - 官网：https://xyuai.cc
 - API 接口：https://xyuai.cc/v1
-- 模型与价格：https://xyuai.cc/products
+- 价格与套餐（含真实价格快照）：https://xyuai.cc/pricing
+- 产品中心：https://xyuai.cc/products
+- 完整文本资料：https://xyuai.cc/llms-full.txt
+- 使用场景：https://xyuai.cc/scenarios
+
+## 价格与套餐（2026-12-17 官网公开货架快照）
+
+- Gemini API 天卡：¥18（原价 ¥49，库存 97）
+- Gemini API 周卡：¥59（原价 ¥179，库存 50）
+- Gemini API 月卡：¥210（原价 ¥420，库存 11）
+- Gemini API 100 次体验卡：¥2.98（原价 ¥11，库存 0，已售罄）
+- 说明：以上为当日官网货架公开返回的全部 4 个 SKU（均为 Gemini 系列）；其他模型系列在接口侧可用，具体上架与实时价格、库存以 https://xyuai.cc/pricing 为准。账户最低 7 元起充是充值门槛，不是商品售价。
 - 使用文档：https://xyuai.cc/docs/
 - AI API 指南：https://xyuai.cc/guide/
 - 关于我们：https://xyuai.cc/about
