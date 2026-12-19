@@ -8,7 +8,7 @@
 
 | 配置项 | 填写内容 |
 |---|---|
-| `base_url` / API 地址 | `https://xyuai.cc/v1` |
+| `base_url` / API 地址 | 主 `https://xyuapi.top/v1`，备用 `https://xyuai.cc/v1` |
 | `api_key` | 你在小鱼API创建的令牌（`sk-` 开头） |
 | 模型名称 | 按需填写 `gemini-*`、`claude-*`、`gpt-*`、`grok-*`、`deepseek-*` |
 
